@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2f3131",
+                    "on-tertiary-fixed": "#24191c",
+                    "primary-container": "#ffe2e7",
+                    "surface": "#f9f9f9",
+                    "secondary-container": "#f1dede",
+                    "on-secondary-fixed-variant": "#504444",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#4d4446",
+                    "on-primary-container": "#865d66",
+                    "surface-variant": "#e2e2e2",
+                    "on-primary-fixed-variant": "#613c45",
+                    "surface-bright": "#f9f9f9",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#ffd9e0",
+                    "on-surface": "#1a1c1c",
+                    "on-tertiary-fixed-variant": "#514347",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#ecb9c4",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadada",
+                    "surface-container": "#eeeeee",
+                    "secondary-fixed": "#f1dede",
+                    "surface-container-high": "#e8e8e8",
+                    "on-secondary-container": "#6f6161",
+                    "error-container": "#ffdad6",
+                    "primary-fixed-dim": "#ecb9c4",
+                    "on-primary": "#ffffff",
+                    "background": "#f9f9f9",
+                    "outline-variant": "#d0c3c5",
+                    "primary": "#7b535c",
+                    "tertiary": "#6a5b5e",
+                    "secondary-fixed-dim": "#d4c2c2",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-primary-fixed": "#2f121a",
+                    "on-secondary-fixed": "#231919",
+                    "tertiary-fixed-dim": "#d5c2c6",
+                    "tertiary-fixed": "#f2dde1",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#f9e4e8",
+                    "on-tertiary-container": "#746568",
+                    "outline": "#7f7476",
+                    "surface-container-low": "#f3f3f3",
+                    "secondary": "#695b5b",
+                    "on-background": "#1a1c1c",
+                    "surface-tint": "#7b535c",
+                    "surface-container-highest": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .brand-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<a class="text-2xl font-bold tracking-tighter text-[#7b535c] dark:text-[#ffe2e7]" href="index.html">Zeina</a>
+<div class="hidden md:flex items-center space-x-8 font-plus-jakarta text-sm tracking-tight">
+<a class="text-[#7b535c] dark:text-[#ffe2e7] border-b-2 border-[#7b535c] pb-1 transition-colors duration-300" href="shop_all_zeina_atelier.html">Shop All</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-[#7b535c] transition-colors duration-300" href="shop_all_zeina_atelier.html">New Arrivals</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-[#7b535c] transition-colors duration-300" href="shop_all_zeina_atelier.html">Best Sellers</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-[#7b535c] transition-colors duration-300" href="index.html">The Atelier</a>
+</div>
+<div class="flex items-center space-x-5">
+<button class="scale-105 transition-transform text-[#7b535c] dark:text-[#ffe2e7]">
+<span class="material-symbols-outlined">person</span>
+</button>
+<a class="scale-105 transition-transform text-[#7b535c] dark:text-[#ffe2e7] relative" href="your_cart_zeina_atelier.html">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] w-4 h-4 rounded-full flex items-center justify-center">2</span>
+</a>
+</div>
+</div>
+</nav>
+<main class="pt-24 min-h-screen">
+<div class="max-w-7xl mx-auto px-8">
+<!-- Page Header -->
+<header class="mb-12">
+<h1 class="text-5xl font-extrabold tracking-tighter text-primary mb-4">Shop All</h1>
+<p class="text-on-surface-variant max-w-xl font-body">Discover our curated collection of luxury nail essentials and bespoke atelier pieces designed for the discerning aesthetic.</p>
+</header>
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Sidebar / Filter -->
+<aside class="w-full lg:w-64 space-y-10">
+<div class="space-y-6">
+<div>
+<h3 class="text-sm font-bold uppercase tracking-widest text-on-surface mb-4">Category</h3>
+<div class="flex flex-wrap lg:flex-col gap-2">
+<button class="flex items-center justify-between px-4 py-2 bg-primary text-on-primary rounded-full text-sm font-medium transition-all duration-300">
+                                    All Products
+                                    <span class="material-symbols-outlined text-sm">check_circle</span>
+</button>
+<button class="px-4 py-2 bg-surface-container-high hover:bg-secondary-container text-on-surface-variant rounded-full text-sm font-medium transition-all">
+                                    Press-On Sets
+                                </button>
+<button class="px-4 py-2 bg-surface-container-high hover:bg-secondary-container text-on-surface-variant rounded-full text-sm font-medium transition-all">
+                                    Care &amp; Oils
+                                </button>
+<button class="px-4 py-2 bg-surface-container-high hover:bg-secondary-container text-on-surface-variant rounded-full text-sm font-medium transition-all">
+                                    Tools
+                                </button>
+</div>
+</div>
+<div class="pt-6">
+<h3 class="text-sm font-bold uppercase tracking-widest text-on-surface mb-4">Price Range</h3>
+<div class="space-y-4">
+<input class="w-full h-1 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-primary" max="200" min="0" step="10" type="range"/>
+<div class="flex justify-between text-xs font-medium text-on-surface-variant">
+<span>$0</span>
+<span>$200+</span>
+</div>
+</div>
+</div>
+<div class="pt-6">
+<h3 class="text-sm font-bold uppercase tracking-widest text-on-surface mb-4">Size</h3>
+<div class="flex flex-wrap gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high text-xs font-bold hover:bg-primary hover:text-on-primary transition-all">XS</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high text-xs font-bold hover:bg-primary hover:text-on-primary transition-all">S</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-primary text-on-primary text-xs font-bold">M</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high text-xs font-bold hover:bg-primary hover:text-on-primary transition-all">L</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<section class="flex-1">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+<!-- Product Card 1 -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-transform duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden relative">
+<img alt="Velvet Rose Press-On Set" class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110" data-alt="Close-up of elegant matte rose-colored press-on nails on a soft cream silk background with natural morning light" src="images/ZX018-4-768x768.jpg"/>
+<button class="absolute bottom-4 right-4 bg-white/90 backdrop-blur p-3 rounded-full shadow-lg opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Velvet Rose</h3>
+<span class="text-primary font-bold text-lg">$42.00</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">Hand-painted matte finish in dusty rose.</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-transform duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden relative">
+<img alt="Celestial Pearl Set" class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110" data-alt="High-end studio shot of iridescent white almond shaped nails with delicate pearl accents on a soft gray textured surface" src="images/ZX027-2-768x768.jpg"/>
+<button class="absolute bottom-4 right-4 bg-white/90 backdrop-blur p-3 rounded-full shadow-lg opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Celestial Pearl</h3>
+<span class="text-primary font-bold text-lg">$58.00</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">Iridescent shimmer with micro-pearl detailing.</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-transform duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden relative">
+<img alt="Midnight Quartz Set" class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110" data-alt="Dark emerald and gold marbled press-on nails arranged on a black marble slab with luxury studio lighting" src="images/ZX039-3-768x768.jpg"/>
+<button class="absolute bottom-4 right-4 bg-white/90 backdrop-blur p-3 rounded-full shadow-lg opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Midnight Quartz</h3>
+<span class="text-primary font-bold text-lg">$48.00</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">Deep emerald marble with 24k gold leaf flakes.</p>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-transform duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden relative">
+<img alt="Nourishing Elixir" class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110" data-alt="Minimalist frosted glass bottle of cuticle oil with a gold dropper, placed next to a soft pink peony petal" src="images/ZX041-3-768x768.jpg"/>
+<button class="absolute bottom-4 right-4 bg-white/90 backdrop-blur p-3 rounded-full shadow-lg opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Nourishing Elixir</h3>
+<span class="text-primary font-bold text-lg">$24.00</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">Organic almond and jojoba cuticle revival oil.</p>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-transform duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden relative">
+<img alt="Silk Nude Set" class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110" data-alt="Perfectly manicured hands with soft beige-nude nails holding a porcelain cup, soft focus daylight" src="images/ZX018-4-768x768.jpg"/>
+<button class="absolute bottom-4 right-4 bg-white/90 backdrop-blur p-3 rounded-full shadow-lg opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Silk Nude</h3>
+<span class="text-primary font-bold text-lg">$38.00</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">The quintessential nude. Timeless and sophisticated.</p>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group bg-surface-container-lowest rounded-lg overflow-hidden transition-transform duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden relative">
+<img alt="Aura Blush Set" class="w-full h-full object-cover transition-scale duration-700 group-hover:scale-110" data-alt="Gradient pink to white aura nail design on short square shapes, modern editorial beauty photography style" src="images/ZX027-2-768x768.jpg"/>
+<button class="absolute bottom-4 right-4 bg-white/90 backdrop-blur p-3 rounded-full shadow-lg opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0 hover:bg-primary hover:text-white">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-bold text-lg text-on-surface group-hover:text-primary transition-colors">Aura Blush</h3>
+<span class="text-primary font-bold text-lg">$45.00</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">Soft gradient transition from ballet pink to cream.</p>
+</div>
+</div>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-20 flex justify-center">
+<button class="group relative px-10 py-4 bg-primary text-on-primary rounded-full font-bold overflow-hidden transition-all hover:pr-14">
+<span class="relative z-10">Load More Products</span>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 opacity-0 transition-all group-hover:opacity-100">arrow_forward</span>
+</button>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-20 bg-zinc-100 dark:bg-zinc-900">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 px-8 max-w-7xl mx-auto">
+<div class="space-y-4">
+<div class="text-xl font-bold text-zinc-900 dark:text-white">Zeina</div>
+<p class="font-inter text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400">Elevating the digital atelier experience through curated beauty essentials.</p>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-inter text-xs uppercase tracking-widest text-zinc-900 dark:text-white font-bold">Shop</h4>
+<a class="font-inter text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors" href="#">Sustainability</a>
+<a class="font-inter text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-inter text-xs uppercase tracking-widest text-zinc-900 dark:text-white font-bold">Inquiry</h4>
+<a class="font-inter text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-inter text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white transition-colors" href="#">Contact Us</a>
+</div>
+<div class="space-y-4">
+<h4 class="font-inter text-xs uppercase tracking-widest text-zinc-900 dark:text-white font-bold">Newsletter</h4>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-zinc-300 dark:border-zinc-700 py-2 focus:outline-none focus:border-primary text-xs uppercase tracking-widest transition-colors" placeholder="YOUR EMAIL" type="email"/>
+<button class="absolute right-0 top-2 text-primary">
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-zinc-200 dark:border-zinc-800 flex justify-between items-center">
+<p class="font-inter text-[10px] uppercase tracking-[0.2em] text-zinc-400">© 2024 Zeina Atelier. All rights reserved.</p>
+<div class="flex space-x-6">
+<span class="material-symbols-outlined text-zinc-400 text-lg hover:text-primary cursor-pointer transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined text-zinc-400 text-lg hover:text-primary cursor-pointer transition-colors">brand_awareness</span>
+</div>
+</div>
+</footer>
+</body></html>

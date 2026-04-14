@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Cart | Zeina</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary-fixed": "#24191c",
+                        "primary-container": "#ffe2e7",
+                        "surface": "#f9f9f9",
+                        "secondary-container": "#f1dede",
+                        "on-secondary-fixed-variant": "#504444",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#4d4446",
+                        "on-primary-container": "#865d66",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-fixed-variant": "#613c45",
+                        "surface-bright": "#f9f9f9",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#ffd9e0",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#514347",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#ecb9c4",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dadada",
+                        "surface-container": "#eeeeee",
+                        "secondary-fixed": "#f1dede",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-container": "#6f6161",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ecb9c4",
+                        "on-primary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "outline-variant": "#d0c3c5",
+                        "primary": "#7b535c",
+                        "tertiary": "#6a5b5e",
+                        "secondary-fixed-dim": "#d4c2c2",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary-fixed": "#2f121a",
+                        "on-secondary-fixed": "#231919",
+                        "tertiary-fixed-dim": "#d5c2c6",
+                        "tertiary-fixed": "#f2dde1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#f9e4e8",
+                        "on-tertiary-container": "#746568",
+                        "outline": "#7f7476",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary": "#695b5b",
+                        "on-background": "#1a1c1c",
+                        "surface-tint": "#7b535c",
+                        "surface-container-highest": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<a class="text-2xl font-bold tracking-tighter text-[#7b535c] dark:text-[#ffe2e7]" href="index.html">Zeina</a>
+<div class="hidden md:flex items-center space-x-8 font-plus-jakarta text-sm tracking-tight">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-[#7b535c] transition-colors duration-300" href="shop_all_zeina_atelier.html">Shop All</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-[#7b535c] transition-colors duration-300" href="shop_all_zeina_atelier.html">New Arrivals</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-[#7b535c] transition-colors duration-300" href="shop_all_zeina_atelier.html">Best Sellers</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-[#7b535c] transition-colors duration-300" href="index.html">The Atelier</a>
+</div>
+<div class="flex items-center space-x-6 text-[#7b535c] dark:text-[#ffe2e7]">
+<button class="scale-105 transition-transform"><span class="material-symbols-outlined">person</span></button>
+<a class="scale-105 transition-transform relative" href="your_cart_zeina_atelier.html">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute -top-2 -right-2 bg-primary text-on-primary text-[10px] w-4 h-4 flex items-center justify-center rounded-full">3</span>
+</a>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto">
+<header class="mb-12">
+<h1 class="text-4xl md:text-5xl font-extrabold tracking-tighter text-on-surface mb-2">Shopping Bag</h1>
+<p class="text-on-surface-variant font-body">Review your curated selection</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Cart Items List (8 Columns) -->
+<section class="lg:col-span-8 space-y-8">
+<!-- Cart Item 1 -->
+<div class="flex flex-col sm:flex-row gap-6 bg-surface-container-lowest p-6 rounded-lg transition-transform hover:scale-[1.01] duration-300">
+<div class="w-full sm:w-40 aspect-[4/5] bg-surface-container-low rounded-DEFAULT overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close up of elegant soft pink press-on nails with minimalist white line art on a clean neutral background" src="images/ZX018-4-768x768.jpg"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold tracking-tight text-on-surface">Rosé Quartz Press-Ons</h3>
+<p class="text-sm text-on-surface-variant mt-1">Shape: Almond • Length: Medium</p>
+</div>
+<span class="text-xl font-headline font-semibold text-primary">$42.00</span>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container-high rounded-full px-4 py-1.5 space-x-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="font-medium text-sm w-4 text-center">1</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+<button class="flex items-center text-on-surface-variant hover:text-error transition-colors gap-2 text-sm uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-lg">delete</span>
+                                Remove
+                            </button>
+</div>
+</div>
+</div>
+<!-- Cart Item 2 -->
+<div class="flex flex-col sm:flex-row gap-6 bg-surface-container-lowest p-6 rounded-lg transition-transform hover:scale-[1.01] duration-300">
+<div class="w-full sm:w-40 aspect-[4/5] bg-surface-container-low rounded-DEFAULT overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Professional grade nail adhesive and cuticle oil kit on a white marble surface with soft natural lighting" src="images/ZX027-2-768x768.jpg"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold tracking-tight text-on-surface">The Essential Prep Kit</h3>
+<p class="text-sm text-on-surface-variant mt-1">Includes Buffer, Glue, and Cuticle Oil</p>
+</div>
+<span class="text-xl font-headline font-semibold text-primary">$24.00</span>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container-high rounded-full px-4 py-1.5 space-x-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="font-medium text-sm w-4 text-center">1</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+<button class="flex items-center text-on-surface-variant hover:text-error transition-colors gap-2 text-sm uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-lg">delete</span>
+                                Remove
+                            </button>
+</div>
+</div>
+</div>
+<!-- Cart Item 3 -->
+<div class="flex flex-col sm:flex-row gap-6 bg-surface-container-lowest p-6 rounded-lg transition-transform hover:scale-[1.01] duration-300">
+<div class="w-full sm:w-40 aspect-[4/5] bg-surface-container-low rounded-DEFAULT overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Matte sage green press-on nails with golden foil accents styled on a hand holding a porcelain tea cup" src="images/ZX039-3-768x768.jpg"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-xl font-bold tracking-tight text-on-surface">Sage &amp; Gold Accents</h3>
+<p class="text-sm text-on-surface-variant mt-1">Shape: Coffin • Length: Long</p>
+</div>
+<span class="text-xl font-headline font-semibold text-primary">$48.00</span>
+</div>
+<div class="flex items-center justify-between mt-6">
+<div class="flex items-center bg-surface-container-high rounded-full px-4 py-1.5 space-x-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+<span class="font-medium text-sm w-4 text-center">1</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+</div>
+<button class="flex items-center text-on-surface-variant hover:text-error transition-colors gap-2 text-sm uppercase tracking-widest font-label">
+<span class="material-symbols-outlined text-lg">delete</span>
+                                Remove
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Order Summary (4 Columns) -->
+<aside class="lg:col-span-4">
+<div class="sticky top-32 bg-surface-container-low p-8 rounded-lg">
+<h2 class="text-2xl font-bold tracking-tight mb-8">Summary</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-on-surface-variant">
+<span class="font-body">Subtotal</span>
+<span class="font-headline">$114.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="font-body">Estimated Shipping</span>
+<span class="font-headline">$0.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span class="font-body">Tax</span>
+<span class="font-headline">$9.12</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/20 flex justify-between text-on-surface">
+<span class="font-bold text-lg">Total</span>
+<span class="font-headline font-extrabold text-2xl text-primary">$123.12</span>
+</div>
+</div>
+<div class="space-y-4">
+<a class="w-full bg-primary text-on-primary py-4 rounded-full font-bold uppercase tracking-widest text-sm hover:scale-[1.02] transition-transform shadow-lg shadow-primary/10 inline-block text-center" href="checkout_zeina_atelier.html">
+                            Checkout
+                        </a>
+<p class="text-[10px] text-center text-on-surface-variant uppercase tracking-widest">
+                            Secure Payment via Stripe &amp; PayPal
+                        </p>
+</div>
+<!-- Promo Code -->
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<label class="block text-xs uppercase tracking-widest font-label text-on-surface-variant mb-3">Promo Code</label>
+<div class="flex gap-2">
+<input class="flex-grow bg-surface-container-lowest border-none rounded-full px-4 text-sm focus:ring-1 focus:ring-primary/20" placeholder="Enter code" type="text"/>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-2 rounded-full font-bold text-xs uppercase tracking-widest">Apply</button>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Empty State (Hidden by default, shown via logic usually) -->
+<div class="hidden flex-col items-center justify-center py-20 text-center">
+<span class="material-symbols-outlined text-6xl text-primary-fixed-dim mb-6" style="font-variation-settings: 'wght' 200;">shopping_bag</span>
+<h2 class="text-3xl font-bold tracking-tight mb-4">Your bag is empty</h2>
+<p class="text-on-surface-variant max-w-xs mb-8">It seems you haven't added any of our curated atelier pieces to your bag yet.</p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold uppercase tracking-widest text-sm hover:scale-[1.05] transition-transform">
+                Start Shopping
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-20 bg-zinc-100 dark:bg-zinc-900">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 px-8 max-w-7xl mx-auto">
+<div>
+<span class="text-xl font-bold text-zinc-900 dark:text-white mb-6 block">Zeina</span>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm leading-relaxed">Elevating the digital atelier experience through curated aesthetic mastery and tactile beauty.</p>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-inter text-xs uppercase tracking-widest text-[#7b535c] dark:text-[#ffe2e7] font-bold">Services</span>
+<a class="text-zinc-500 dark:text-zinc-400 text-xs uppercase tracking-widest hover:text-zinc-900 dark:hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Sustainability</a>
+<a class="text-zinc-500 dark:text-zinc-400 text-xs uppercase tracking-widest hover:text-zinc-900 dark:hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-inter text-xs uppercase tracking-widest text-[#7b535c] dark:text-[#ffe2e7] font-bold">Support</span>
+<a class="text-zinc-500 dark:text-zinc-400 text-xs uppercase tracking-widest hover:text-zinc-900 dark:hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-zinc-500 dark:text-zinc-400 text-xs uppercase tracking-widest hover:text-zinc-900 dark:hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Contact Us</a>
+</div>
+<div>
+<span class="font-inter text-xs uppercase tracking-widest text-[#7b535c] dark:text-[#ffe2e7] font-bold mb-4 block">Newsletter</span>
+<div class="flex border-b border-zinc-300 dark:border-zinc-700 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-xs w-full p-0" placeholder="Your Email" type="email"/>
+<button class="material-symbols-outlined text-zinc-400">arrow_forward</button>
+</div>
+<p class="text-zinc-500 text-[10px] mt-4 tracking-widest uppercase">© 2024 Zeina Atelier. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>

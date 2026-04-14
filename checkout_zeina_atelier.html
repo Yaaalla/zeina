@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout | Zeina Atelier</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-inter { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d0c3c5; border-radius: 10px; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2f3131",
+                        "on-tertiary-fixed": "#24191c",
+                        "primary-container": "#ffe2e7",
+                        "surface": "#f9f9f9",
+                        "secondary-container": "#f1dede",
+                        "on-secondary-fixed-variant": "#504444",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#4d4446",
+                        "on-primary-container": "#865d66",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-fixed-variant": "#613c45",
+                        "surface-bright": "#f9f9f9",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#ffd9e0",
+                        "on-surface": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#514347",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#ecb9c4",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dadada",
+                        "surface-container": "#eeeeee",
+                        "secondary-fixed": "#f1dede",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-container": "#6f6161",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#ecb9c4",
+                        "on-primary": "#ffffff",
+                        "background": "#f9f9f9",
+                        "outline-variant": "#d0c3c5",
+                        "primary": "#7b535c",
+                        "tertiary": "#6a5b5e",
+                        "secondary-fixed-dim": "#d4c2c2",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary-fixed": "#2f121a",
+                        "on-secondary-fixed": "#231919",
+                        "tertiary-fixed-dim": "#d5c2c6",
+                        "tertiary-fixed": "#f2dde1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#f9e4e8",
+                        "on-tertiary-container": "#746568",
+                        "outline": "#7f7476",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary": "#695b5b",
+                        "on-background": "#1a1c1c",
+                        "surface-tint": "#7b535c",
+                        "surface-container-highest": "#e2e2e2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Top Navigation (Shell Implementation) -->
+<header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<a class="text-2xl font-bold tracking-tighter text-primary font-headline" href="index.html">Zeina</a>
+<nav class="hidden md:flex gap-8 items-center font-plus-jakarta text-sm tracking-tight">
+<a class="text-zinc-500 hover:text-primary transition-colors duration-300" href="shop_all_zeina_atelier.html">Shop All</a>
+<a class="text-zinc-500 hover:text-primary transition-colors duration-300" href="shop_all_zeina_atelier.html">New Arrivals</a>
+<a class="text-zinc-500 hover:text-primary transition-colors duration-300" href="shop_all_zeina_atelier.html">Best Sellers</a>
+<a class="text-zinc-500 hover:text-primary transition-colors duration-300" href="index.html">The Atelier</a>
+</nav>
+<div class="flex items-center gap-6">
+<a class="text-primary hover:scale-105 transition-transform" href="your_cart_zeina_atelier.html">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</a>
+<button class="text-primary hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-20 px-4 md:px-8 max-w-7xl mx-auto min-h-screen">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mt-8">
+<!-- Left Column: Checkout Flow -->
+<div class="lg:col-span-7 space-y-12">
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs font-bold font-headline">1</span>
+<h2 class="text-2xl font-bold tracking-tight font-headline text-primary">Contact Information</h2>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="group">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-300 outline-none placeholder:text-outline" placeholder="email@example.com" type="email"/>
+</div>
+<div class="flex items-center gap-2 px-4 mt-2">
+<input class="rounded text-primary focus:ring-primary/20 border-outline-variant" id="newsletter" type="checkbox"/>
+<label class="text-sm text-on-surface-variant" for="newsletter">Keep me updated on new launches and exclusive offers</label>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs font-bold font-headline">2</span>
+<h2 class="text-2xl font-bold tracking-tight font-headline text-primary">Shipping Address</h2>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="group col-span-1">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">First Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-300 outline-none" type="text"/>
+</div>
+<div class="group col-span-1">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">Last Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-300 outline-none" type="text"/>
+</div>
+<div class="group col-span-2">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">Street Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-300 outline-none" type="text"/>
+</div>
+<div class="group col-span-2 md:col-span-1">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">City</label>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-300 outline-none" type="text"/>
+</div>
+<div class="group col-span-1 md:col-span-1">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">Postal Code</label>
+<input class="w-full bg-surface-container-low border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all duration-300 outline-none" type="text"/>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs font-bold font-headline">3</span>
+<h2 class="text-2xl font-bold tracking-tight font-headline text-primary">Shipping Method</h2>
+</div>
+<div class="space-y-4">
+<label class="relative flex items-center justify-between p-6 rounded-2xl bg-surface-container-lowest border-2 border-primary cursor-pointer group transition-all">
+<div class="flex items-center gap-4">
+<div class="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+</div>
+<div>
+<p class="font-medium text-on-surface">Standard Delivery</p>
+<p class="text-sm text-on-surface-variant">3–5 Business Days</p>
+</div>
+</div>
+<p class="font-bold text-primary font-headline">Free</p>
+</label>
+<label class="relative flex items-center justify-between p-6 rounded-2xl bg-surface-container-low border-2 border-transparent hover:border-outline-variant cursor-pointer group transition-all">
+<div class="flex items-center gap-4">
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant"></div>
+<div>
+<p class="font-medium text-on-surface">Express Courier</p>
+<p class="text-sm text-on-surface-variant">Next Day Delivery</p>
+</div>
+</div>
+<p class="font-bold text-primary font-headline">$15.00</p>
+</label>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center text-xs font-bold font-headline">4</span>
+<h2 class="text-2xl font-bold tracking-tight font-headline text-primary">Payment Details</h2>
+</div>
+<div class="bg-surface-container-low rounded-3xl p-8 space-y-6">
+<div class="group">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">Card Number</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 transition-all duration-300 outline-none pr-12" placeholder="0000 0000 0000 0000" type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline-variant" data-icon="credit_card">credit_card</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="group">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">Expiry Date</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 transition-all duration-300 outline-none" placeholder="MM / YY" type="text"/>
+</div>
+<div class="group">
+<label class="block text-xs font-medium text-on-surface-variant mb-2 px-4">CVV</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 transition-all duration-300 outline-none" placeholder="•••" type="text"/>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary -->
+<div class="lg:col-span-5">
+<div class="sticky top-32 space-y-8">
+<div class="bg-surface-container-lowest rounded-3xl p-8 shadow-sm">
+<h3 class="text-xl font-bold font-headline text-primary mb-8">Order Summary</h3>
+<!-- Cart Items -->
+<div class="space-y-6 mb-8">
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container-low rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Luxury Press-on Nails" class="w-full h-full object-cover" data-alt="Close up of elegant mauve colored luxury press on nails with delicate gold detailing on a soft silk background" src="images/ZX018-4-768x768.jpg"/>
+</div>
+<div class="flex flex-col justify-between py-1">
+<div>
+<h4 class="font-medium text-on-surface">Rose Silk Atelier Set</h4>
+<p class="text-xs text-on-surface-variant mt-1">Shape: Almond • Length: Medium</p>
+</div>
+<p class="font-bold text-primary font-headline">$48.00</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-20 h-24 bg-surface-container-low rounded-xl overflow-hidden flex-shrink-0">
+<img alt="Nail Care Kit" class="w-full h-full object-cover" data-alt="Minimalist nail care professional tool kit with gold pusher and files arranged on a clean white surface" src="images/ZX027-2-768x768.jpg"/>
+</div>
+<div class="flex flex-col justify-between py-1">
+<div>
+<h4 class="font-medium text-on-surface">Precision Application Kit</h4>
+<p class="text-xs text-on-surface-variant mt-1">Pro Glue &amp; Buffer Set</p>
+</div>
+<p class="font-bold text-primary font-headline">$22.00</p>
+</div>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="space-y-4 pt-8 border-t border-surface-container-high">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span>$70.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-primary font-medium">Free</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Estimated Tax</span>
+<span>$5.60</span>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-surface-container-high">
+<span class="text-lg font-bold font-headline text-on-surface">Total</span>
+<span class="text-2xl font-bold font-headline text-primary">$75.60</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-headline font-bold py-5 rounded-full mt-10 hover:scale-[1.02] transition-transform active:scale-95 shadow-lg shadow-primary/20">
+                            Complete Order
+                        </button>
+<div class="flex items-center justify-center gap-2 mt-6 text-on-surface-variant text-xs">
+<span class="material-symbols-outlined text-sm" data-icon="lock">lock</span>
+<span>Secure Encrypted Transaction</span>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="grid grid-cols-2 gap-4 px-2">
+<div class="bg-secondary-container/30 p-4 rounded-2xl flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="local_shipping">local_shipping</span>
+<p class="text-[10px] uppercase tracking-widest font-bold text-primary-container brightness-50">Free Shipping</p>
+</div>
+<div class="bg-secondary-container/30 p-4 rounded-2xl flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="reusable_item">recycling</span>
+<p class="text-[10px] uppercase tracking-widest font-bold text-primary-container brightness-50">Reusable Sets</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Shell Implementation) -->
+<footer class="w-full py-12 mt-20 bg-zinc-100 tonal-shift">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 px-8 max-w-7xl mx-auto">
+<div class="space-y-4">
+<h3 class="text-xl font-bold text-zinc-900">Zeina</h3>
+<p class="text-sm text-zinc-500 max-w-xs">Elevated press-on nails for the modern aesthetic. Designed for durability, curated for style.</p>
+</div>
+<div>
+<h4 class="font-inter text-xs uppercase tracking-widest text-zinc-900 mb-6">Customer Care</h4>
+<ul class="space-y-4">
+<li><a class="text-zinc-500 hover:text-zinc-900 transition-colors text-sm" href="#">Sustainability</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-900 transition-colors text-sm" href="#">Shipping &amp; Returns</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-900 transition-colors text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-900 transition-colors text-sm" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-inter text-xs uppercase tracking-widest text-zinc-900 mb-6">Connect</h4>
+<ul class="space-y-4">
+<li><a class="text-zinc-500 hover:text-zinc-900 transition-colors text-sm" href="#">Instagram</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-900 transition-colors text-sm" href="#">TikTok</a></li>
+<li><a class="text-zinc-500 hover:text-zinc-900 transition-colors text-sm" href="#">Pinterest</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-inter text-xs uppercase tracking-widest text-zinc-900 mb-6">Newsletter</h4>
+<div class="flex">
+<input class="bg-white border-none rounded-l-xl px-4 py-2 text-sm w-full focus:ring-0" placeholder="Your email" type="text"/>
+<button class="bg-zinc-900 text-white px-4 py-2 rounded-r-xl text-sm font-bold transition-opacity hover:opacity-90">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-12 pt-8 border-t border-zinc-200">
+<p class="text-center font-inter text-[10px] uppercase tracking-widest text-zinc-400">© 2024 Zeina Atelier. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
